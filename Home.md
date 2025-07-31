@@ -1,3 +1,3 @@
 Welcome to the AssortedBlocks wiki!
 
-Some of the features can be somewhat complicated, so some of them will be explained here.
+Some of the features are quite complicated, so they will be explained here.
